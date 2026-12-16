@@ -143,6 +143,37 @@ footer {
    Milestone 4: responsive design
    ========================================================== */
 
+/* Mobile first: everything above is the phone layout.
+   These queries only ADD rules once the screen is at least this wide. */
+
+/* --- Tablet: 600px and up --- */
+@media (min-width: 600px) {
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);   /* two equal columns */
+  }
+
+  .site-header,
+  main,
+  footer {
+    padding-inline: var(--space-3);          /* more breathing room at the sides */
+  }
+}
+
+/* --- Desktop: 960px and up --- */
+@media (min-width: 960px) {
+  .project-grid {
+    grid-template-columns: repeat(3, 1fr);   /* three equal columns */
+  }
+
+  h1 {
+    font-size: 3rem;                         /* bigger name on a big screen */
+  }
+
+  main section {
+    margin-block: var(--space-4);            /* more space between sections */
+  }
+}
+
 /* ==========================================================
    Milestone 5: mobile menu
    ========================================================== */
