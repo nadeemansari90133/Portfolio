@@ -62,6 +62,83 @@ a {
    Milestone 3: layout with Flexbox and Grid
    ========================================================== */
 
+/* --- Centred content column --- */
+
+/* max-width stops the column getting too wide; margin-inline: auto
+   centres it; padding-inline keeps text off the screen edges */
+.site-header,
+main,
+footer {
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: var(--space-2);
+}
+
+main section {
+  margin-block: var(--space-3);
+}
+
+footer {
+  padding-block: var(--space-3);
+}
+
+/* --- Header: brand on the left, nav on the right (Flexbox) --- */
+
+.site-header {
+  display: flex;
+  justify-content: space-between; /* push children to opposite ends */
+  align-items: center;            /* centre them vertically */
+  flex-wrap: wrap;                /* allow a second line on small screens */
+  gap: var(--space-2);
+  padding-block: var(--space-2);
+}
+
+/* --- Nav list: no bullets, links in a row (Flexbox) --- */
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* --- Skills: chips that wrap onto new lines (Flexbox) --- */
+
+.skill-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.skill-list li {
+  background-color: var(--color-surface);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;           /* fully rounded ends = a chip */
+}
+
+/* --- Projects: one-column grid for now (Grid) --- */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr;     /* one column on mobile */
+  gap: var(--space-2);
+}
+
+.project-card {
+  background-color: var(--color-surface);
+  padding: var(--space-2);
+  border-radius: 0.5rem;
+}
+
+.project-card h3 {
+  margin-top: 0;
+}
+
 /* ==========================================================
    Milestone 4: responsive design
    ========================================================== */

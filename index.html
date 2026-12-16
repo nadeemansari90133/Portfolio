@@ -9,13 +9,15 @@
 </head>
 <body>
 
-    <header>
-        <a href="index.html"><img src="assets/photo.jpg" alt="Portrait of Nadeem Ansari" width="100" height="100"></a>
-        <h1>Nadeem Ansari</h1>
-        <p>B.Tech CSE graduate who loves building clean, responsive digital solutions.</p>
+    <header class="site-header">
+        <div class="brand">
+            <a href="index.html"><img src="assets/photo.jpg" alt="Portrait of Nadeem Ansari" width="100" height="100"></a>
+            <h1>Nadeem Ansari</h1>
+            <p>B.Tech CSE graduate who loves building clean, responsive digital solutions.</p>
+        </div>
 
         <nav>
-            <ul>
+            <ul class="nav-list">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
@@ -49,20 +51,22 @@
         <section id="projects">
             <h2>Projects</h2>
 
-            <article class="project-card">
-                <h3>Loan Origination System</h3>
-                <p>A full-stack platform for secure, multi-role loan processing with maker-checker approvals and real-time application status tracking.</p>
-                <p class="tech">React 18 · Java Spring Boot · PostgreSQL · JWT · Swagger</p>
-                <a href="#">Live demo (coming soon)</a>
-                <a href="#">Source code (coming soon)</a>
-            </article>
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>Loan Origination System</h3>
+                    <p>A full-stack platform for secure, multi-role loan processing with maker-checker approvals and real-time application status tracking.</p>
+                    <p class="tech">React 18 · Java Spring Boot · PostgreSQL · JWT · Swagger</p>
+                    <a href="#">Live demo (coming soon)</a>
+                    <a href="#">Source code (coming soon)</a>
+                </article>
 
-            <article class="project-card">
-                <h3>Client Inquiry Resolution System</h3>
-                <p>Java microservices that automate cross-border payment investigations, with business-rule validation and conditional routing across payment workflows.</p>
-                <p class="tech">Java · Spring Boot · REST APIs</p>
-                <p>Built in a professional setting, so the source code is not public.</p>
-            </article>
+                <article class="project-card">
+                    <h3>Client Inquiry Resolution System</h3>
+                    <p>Java microservices that automate cross-border payment investigations, with business-rule validation and conditional routing across payment workflows.</p>
+                    <p class="tech">Java · Spring Boot · REST APIs</p>
+                    <p>Built in a professional setting, so the source code is not public.</p>
+                </article>
+            </div>
         </section>
 
         <section id="resume">
