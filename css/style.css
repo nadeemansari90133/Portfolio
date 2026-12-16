@@ -178,6 +178,39 @@ footer {
    Milestone 5: mobile menu
    ========================================================== */
 
+/* --- Phone: the menu button is visible, the list is hidden until opened --- */
+
+.menu-toggle {
+  font: inherit;                          /* buttons don't inherit the font by default */
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-accent);
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.nav-list {
+  display: none;                          /* hidden on phones... */
+}
+
+.nav-list.is-open {
+  display: flex;                          /* ...unless JS has added .is-open */
+  margin-top: var(--space-1);
+}
+
+/* --- Wider screens: always show the links, hide the button --- */
+
+@media (min-width: 600px) {
+  .menu-toggle {
+    display: none;
+  }
+
+  .nav-list {
+    display: flex;
+  }
+}
+
 /* ==========================================================
    Milestone 6: accessibility
    ========================================================== */
