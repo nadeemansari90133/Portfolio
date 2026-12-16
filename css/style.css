@@ -1,0 +1,85 @@
+/* =========================================================================
+   style.css — written MOBILE FIRST.
+   The base rules are for small screens. Wider screens are handled
+   later inside @media (min-width: ...) blocks.
+   Work through the sections in milestone order (see GUIDE.md).
+   ========================================================================= */
+
+
+/* -------------------------------------------------------------------------
+   MILESTONE 2 — CSS reset
+   Browsers add their own default margins and sizing. A small reset makes
+   every browser start from the same place.
+   TODO: make every element (and ::before / ::after) use box-sizing: border-box
+   TODO: remove the default margin on body, headings, p, ul
+   TODO: make images responsive (max-width: 100%; display: block)
+   ------------------------------------------------------------------------- */
+
+
+
+/* -------------------------------------------------------------------------
+   MILESTONE 2 — Design tokens (CSS custom properties / "variables")
+   Define your colours, fonts and spacing ONCE here, then use var(--name)
+   everywhere else. Pick your own colours and check their contrast
+   (Milestone 6).
+   ------------------------------------------------------------------------- */
+:root {
+  /* TODO: --color-bg, --color-text, --color-accent, --color-surface */
+  /* TODO: --font-body (a system font stack is fine, no downloads needed) */
+  /* TODO: --space-1, --space-2, --space-3 ... (a spacing scale) */
+  /* TODO: --max-width for the content column */
+}
+
+
+/* -------------------------------------------------------------------------
+   MILESTONE 2 — Base typography
+   TODO: style body (font-family, line-height, color, background) using
+         your variables
+   TODO: give headings and paragraphs comfortable spacing
+   ------------------------------------------------------------------------- */
+
+
+
+/* -------------------------------------------------------------------------
+   MILESTONE 3 — Layout
+   TODO: centre the content column: max-width + margin-inline: auto + padding
+   TODO: header: Flexbox — logo on the left, nav on the right
+   TODO: nav list: remove bullets, lay links out in a row
+   TODO: skills list: Flexbox with flex-wrap: wrap ("chips")
+   TODO: project cards: CSS Grid, one column on mobile
+   ------------------------------------------------------------------------- */
+
+
+
+/* -------------------------------------------------------------------------
+   MILESTONE 4 — Responsive (media queries)
+   Mobile styles are already the default above. Add rules for wider screens.
+   TODO: @media (min-width: 600px)  { ... e.g. 2 project columns }
+   TODO: @media (min-width: 960px)  { ... e.g. 3 project columns, bigger h1 }
+   ------------------------------------------------------------------------- */
+
+
+
+/* -------------------------------------------------------------------------
+   MILESTONE 5 — Mobile navigation
+   TODO: on small screens hide the nav list unless it has the class .is-open
+   TODO: inside your min-width media query, always show the list and hide
+         the menu button
+   ------------------------------------------------------------------------- */
+
+
+
+/* -------------------------------------------------------------------------
+   MILESTONE 6 — Accessibility
+   TODO: a clear, visible :focus-visible outline for links and buttons
+   TODO: style the skip link (hidden off-screen until it receives focus)
+   TODO: respect prefers-reduced-motion if you add any animation/transition
+   ------------------------------------------------------------------------- */
+
+
+
+/* -------------------------------------------------------------------------
+   MILESTONE 7 (optional) — Dark theme
+   TODO: [data-theme="dark"] { override your colour variables here }
+   Because every rule uses var(--...), only the variables need to change.
+   ------------------------------------------------------------------------- */
