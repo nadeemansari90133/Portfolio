@@ -30,6 +30,7 @@ img {
   --color-text: #1f2328;      /* main text */
   --color-accent: #0b5cad;    /* links and highlights */
   --color-surface: #f6f8fa;   /* project cards */
+  --color-on-accent: #ffffff; /* text on top of the accent colour */
 
   /* spacing scale (rem = relative to the root font size) */
   --space-1: 0.5rem;
@@ -180,7 +181,8 @@ footer {
 
 /* --- Phone: the menu button is visible, the list is hidden until opened --- */
 
-.menu-toggle {
+.menu-toggle,
+.theme-toggle {
   font: inherit;                          /* buttons don't inherit the font by default */
   color: var(--color-text);
   background-color: var(--color-surface);
@@ -215,6 +217,52 @@ footer {
    Milestone 6: accessibility
    ========================================================== */
 
+/* --- Visible keyboard focus (never remove outlines without a replacement) --- */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* --- Skip link: off-screen until a keyboard user tabs to it --- */
+
+.skip-link {
+  position: absolute;
+  left: -9999px;                  /* off-screen, but still focusable */
+}
+
+.skip-link:focus {
+  left: var(--space-2);           /* bring it back on screen */
+  top: var(--space-2);
+  z-index: 100;                   /* sit above everything else */
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);  /* passes 4.5:1 on the accent in both themes */
+  padding: var(--space-1) var(--space-2);
+  border-radius: 0.5rem;
+}
+
 /* ==========================================================
    Milestone 7: dark theme
    ========================================================== */
+
+/* --- Header controls: nav and theme button side by side --- */
+
+.header-controls {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* --- Dark theme: override ONLY the colour variables --- */
+/* JS sets <html data-theme="dark">, which matches this selector */
+
+[data-theme="dark"] {
+  --color-bg: #0d1117;
+  --color-text: #e6edf3;
+  --color-accent: #58a6ff;
+  --color-surface: #161b22;
+  --color-on-accent: #0d1117;     /* dark text on the lighter blue */
+  color-scheme: dark;             /* dark scrollbars and form controls */
+}
