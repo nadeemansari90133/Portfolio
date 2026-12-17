@@ -1,45 +1,37 @@
-# [Your Name] — Portfolio
+# Mohd Nadeem Ansari — Portfolio
 
-[One sentence: what this site is, e.g. "My personal portfolio website, built from scratch with HTML, CSS and JavaScript."]
+My personal portfolio website showcasing my skills, projects, and experience as a Computer Science Engineering graduate. Built from scratch using HTML, CSS, and JavaScript.
 
-**Live site:** [GitHub Pages URL]
-
-![Screenshot of the site]([path-to-screenshot, e.g. assets/screenshot.png])
+**Live Site:** https://nadeemansari90133.github.io/Portfolio/
 
 ## Features
-- [Responsive, mobile-first layout using Flexbox and CSS Grid]
-- [Mobile navigation menu built with vanilla JavaScript]
-- [Light/dark theme toggle saved in localStorage — remove if you didn't build it]
-- [Accessibility: semantic HTML, keyboard focus styles, skip link, alt text, AA contrast]
-- [Downloadable resume]
+- Responsive layout for desktop, tablet, and mobile.
+- Mobile navigation menu.
+- Light and dark theme toggle.
+- Accessible navigation and keyboard focus styles.
+- Downloadable resume.
 
-## Built with
+## Built With
 - HTML5
-- CSS3 (custom properties, Flexbox, Grid, media queries)
-- JavaScript (no frameworks, no build step)
-- Hosted on GitHub Pages
+- CSS3 (Flexbox, Grid, Media Queries, CSS Variables)
+- JavaScript (Vanilla JavaScript)
+- Git and GitHub
+- GitHub Pages
 
-## Projects featured
-| Project | Live demo | Source |
-|---|---|---|
-| College fest registration form | [demo URL] | [repo URL] |
-| Expense-splitting app | [demo URL] | [repo URL] |
+## Projects Featured
+- Loan Origination System
+- Client Inquiry Resolution System
 
-## Run it locally
+## Run Locally
+
 ```bash
-git clone [GitHub URL of this repo]
-cd [repo-name]
-# then open index.html in your browser
+git clone https://github.com/nadeemansari90133/Portfolio.git
+cd Portfolio
 ```
 
-## What I learned
-- [Something you learned, in your own words]
-- [Something that was hard and how you solved it]
-
-## Future improvements
-- [An improvement you plan to make]
+Open `index.html` in your browser.
 
 ## Contact
-- Email: [your-email]
-- LinkedIn: [LinkedIn URL]
-- GitHub: [GitHub profile URL]
+- GitHub: https://github.com/nadeemansari90133
+- LinkedIn: https://www.linkedin.com/in/nadeemansari90133/
+- Email: nadeemansari90133@gmail.com

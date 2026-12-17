@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nadeem Ansari | Portfolio</title>
-    <meta name="description" content="Nadeem Ansari, a B.Tech CSE graduate and application developer building clean, responsive digital solutions. Browse my projects, skills and resume.">
+    <title>Mohd Nadeem Ansari | Portfolio</title>
+    <meta name="description" content="Mohd Nadeem Ansari, a B.Tech CSE graduate (2026) and web developer building clean, responsive, accessible web apps. Browse my projects, experience, skills and resume.">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
 </head>
@@ -14,9 +14,9 @@
 
     <header class="site-header">
         <div class="brand">
-            <a href="index.html"><img src="assets/photo.jpg" alt="Portrait of Nadeem Ansari" width="100" height="100"></a>
-            <h1>Nadeem Ansari</h1>
-            <p>B.Tech CSE graduate who loves building clean, responsive digital solutions.</p>
+            <a href="index.html"><img src="assets/photo.jpg" alt="Portrait of Mohd Nadeem Ansari" width="100" height="100"></a>
+            <h1>Mohd Nadeem Ansari</h1>
+            <p>B.Tech CSE graduate (2026) building clean, responsive, and accessible web applications.</p>
         </div>
 
         <div class="header-controls">
@@ -24,6 +24,7 @@
                 <button class="menu-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
                 <ul id="nav-list" class="nav-list">
                     <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#resume">Resume</a></li>
@@ -38,20 +39,29 @@
 
         <section id="about">
             <h2>About</h2>
-            <p>I'm a B.Tech Computer Science graduate who loves building things for the web and solving real-world problems through code.</p>
-            <p>I work as an Analyst in App Development at Standard Chartered GBS, where I build Java-based REST backend workflows that automate cross-border payment investigations.</p>
+            <p>I'm a B.Tech Computer Science and Engineering graduate (2026) with a C++ certificate (Very Good grade) and a year-long MERN stack development course.</p>
+            <p>I completed a 5-month Web Development internship as a Tech Associate at JUFMY, and I enjoy building responsive, accessible web applications—seeking a Tech Associate role in Bengaluru.</p>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <article class="project-card">
+                <h3>Tech Associate (Web Development Intern) — JUFMY</h3>
+                <p>Jul 2026 – Dec 2026 · Certificate No.: #9899-134BB756</p>
+                <p>Completed a 5-month internship in the Web Development department, contributing to web development initiatives and technical strategy while coordinating workflows to support smooth day-to-day operations.</p>
+            </article>
         </section>
 
         <section id="skills">
             <h2>Skills</h2>
             <ul class="skill-list">
-                <li>Java and Spring Boot</li>
-                <li>Python, C++ and SQL</li>
-                <li>React</li>
-                <li>REST APIs</li>
-                <li>PostgreSQL and MySQL</li>
-                <li>Git, Docker and CI/CD</li>
-                <li>AWS and Azure DevOps</li>
+                <li>C++</li>
+                <li>JavaScript (ES6+)</li>
+                <li>Python (basic)</li>
+                <li>HTML5 &amp; CSS3 (Flexbox, Grid, media queries)</li>
+                <li>DOM manipulation &amp; localStorage</li>
+                <li>Web accessibility (ARIA)</li>
+                <li>Git, GitHub &amp; GitHub Pages</li>
             </ul>
         </section>
 
@@ -60,18 +70,26 @@
 
             <div class="project-grid">
                 <article class="project-card">
-                    <h3>Loan Origination System</h3>
-                    <p>A full-stack platform for secure, multi-role loan processing with maker-checker approvals and real-time application status tracking.</p>
-                    <p class="tech">React 18 · Java Spring Boot · PostgreSQL · JWT · Swagger</p>
-                    <a href="#" aria-label="Live demo (coming soon) for Loan Origination System">Live demo (coming soon)</a>
-                    <a href="#" aria-label="Source code (coming soon) for Loan Origination System">Source code (coming soon)</a>
+                    <h3>Circuit &amp; Code Fest — Event Registration</h3>
+                    <p>Registration system with two-layer validation (native HTML constraints and JavaScript checks with screen-reader-linked errors), dynamic team-member fields, duplicate sign-up prevention, live search/filter, and safe CSV export.</p>
+                    <p class="tech">HTML5 · CSS3 · JavaScript · localStorage</p>
+                    <a href="https://nadeemansari90133.github.io/fest-Registration/" target="_blank" rel="noopener noreferrer" aria-label="Live demo for Circuit and Code Fest Event Registration">Live demo</a>
+                    <a href="https://github.com/nadeemansari90133/fest-Registration" target="_blank" rel="noopener noreferrer" aria-label="Source code for Circuit and Code Fest Event Registration">Source code</a>
                 </article>
 
                 <article class="project-card">
-                    <h3>Client Inquiry Resolution System</h3>
-                    <p>Java microservices that automate cross-border payment investigations, with business-rule validation and conditional routing across payment workflows.</p>
-                    <p class="tech">Java · Spring Boot · REST APIs</p>
-                    <p>Built in a professional setting, so the source code is not public.</p>
+                    <h3>Baant — Expense Splitting App</h3>
+                    <p>Expense splitter that handles all money as integer paise to avoid floating-point errors, with Indian-format (en-IN) display, deterministic equal splits, net-balance calculation, and a greedy settle-up algorithm.</p>
+                    <p class="tech">JavaScript · HTML5 · CSS3 · localStorage</p>
+                    <a href="https://github.com/nadeemansari90133/bill-splitter" target="_blank" rel="noopener noreferrer" aria-label="Source code for Baant Expense Splitting App">Source code</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>Responsive, mobile-first portfolio with semantic HTML5, CSS Grid and Flexbox layouts, a keyboard- and screen-reader-friendly navigation menu, and a persistent light/dark theme toggle.</p>
+                    <p class="tech">HTML5 · CSS3 · JavaScript · GitHub Pages</p>
+                    <a href="https://nadeemansari90133.github.io/Portfolio/" target="_blank" rel="noopener noreferrer" aria-label="Live demo for Personal Portfolio Website">Live demo</a>
+                    <a href="https://github.com/nadeemansari90133/Portfolio" target="_blank" rel="noopener noreferrer" aria-label="Source code for Personal Portfolio Website">Source code</a>
                 </article>
             </div>
         </section>
@@ -84,6 +102,7 @@
         <section id="contact">
             <h2>Contact</h2>
             <ul>
+                <li><a href="tel:+919354854354">+91 9354854354</a></li>
                 <li><a href="mailto:nadeemansari90133@gmail.com">nadeemansari90133@gmail.com</a></li>
                 <li><a href="https://github.com/nadeemansari90133" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                 <li><a href="https://www.linkedin.com/in/nadeemansari90133/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
@@ -93,7 +112,7 @@
     </main>
 
     <footer>
-        <p>&copy; <span id="year">2026</span> Nadeem Ansari</p>
+        <p>&copy; <span id="year">2026</span> Mohd Nadeem Ansari</p>
     </footer>
 
 </body>
